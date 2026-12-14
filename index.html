@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>音楽制作・作家事務所 | Core Creative Inc. リニューアル提案</title>
+<meta name="description" content="作詞、作曲、編曲、プロデュース、レコーディング、劇伴、CM音楽。横浜の音楽制作・作家事務所 株式会社Core Creative のサイトリニューアル提案(デザイン案)です。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a0a0c">
+<meta property="og:title" content="Core Creative Inc. リニューアル提案">
+<meta property="og:description" content="音楽制作・作家事務所 Core Creative のサイトリニューアル デザイン提案">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a0c'/%3E%3Cpath d='M6 20h3v6H6zM11 12h3v14h-3zM16 6h3v20h-3zM21 14h3v12h-3z' fill='%23ff4a1c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Core Creative トップへ">
+    <img src="https://corecreative.jp/wp-content/uploads/2022/01/271833428_1280043315796674_4105518915942668148_n-e1642996678691-300x151.png" alt="Core Creative" width="300" height="151" class="brand-logo" id="brandLogo">
+    <span class="brand-text">CORE CREATIVE</span>
+  </a>
+  <nav class="menu" id="menu" aria-label="メインメニュー">
+    <a href="#works">Works</a>
+    <a href="#creators">Music Creators</a>
+    <a href="#engineers">Engineers</a>
+    <a href="#visual">Visual Creators</a>
+    <a href="#label">Core Music Label</a>
+    <a href="#company">Company</a>
+    <a class="cta" href="#audition">Creators Audition</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Core Creative">
+  <canvas id="eq" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <p class="eyebrow">YOKOHAMA / MUSIC PRODUCTION &amp; SONGWRITER AGENCY</p>
+    <h1 class="hero-title"><span>CORE</span><span>CREATIVE</span></h1>
+    <p class="hero-jp">音楽制作・作家事務所</p>
+    <p class="hero-sub">作詞、作曲、編曲、プロデュース、レコーディング。<br>楽曲を生み出す人が集まる、横浜の音楽プロダクション。</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#works">最新のWorksを見る</a>
+      <a class="btn ghost" href="#audition">クリエイターオーディション</a>
+    </div>
+    <ul class="hero-stats" id="stats" aria-label="登録クリエイター数"></ul>
+  </div>
+  <a class="scroll-cue" href="#news" aria-label="下へスクロール"><span></span></a>
+</section>
+
+<section class="sec" id="news">
+  <div class="wrap">
+    <header class="sec-head"><p class="num">01</p><h2>News</h2><p class="sub">お知らせ</p></header>
+    <ul class="news-list" id="newsList"></ul>
+  </div>
+</section>
+
+<section class="sec alt" id="works">
+  <div class="wrap">
+    <header class="sec-head"><p class="num">02</p><h2>Works</h2><p class="sub">制作実績 / 最新12件</p></header>
+    <div class="grid grid-works" id="gridWorks"></div>
+    <p class="more"><a class="btn ghost" href="https://corecreative.jp/works-2" target="_blank" rel="noopener">すべてのWorksを見る(既存サイトへ移動します)</a></p>
+  </div>
+</section>
+
+<section class="sec" id="creators">
+  <div class="wrap">
+    <header class="sec-head"><p class="num">03</p><h2>Music Creators</h2><p class="sub">作曲家・編曲家・演奏家</p></header>
+    <div class="chips" id="chips" role="group" aria-label="役割で絞り込み"></div>
+    <div class="grid grid-people" id="gridCreators"></div>
+    <p class="more"><a class="btn ghost" href="https://corecreative.jp/other-creators" target="_blank" rel="noopener">その他のクリエイター(既存サイトへ移動します)</a></p>
+  </div>
+</section>
+
+<section class="sec alt" id="engineers">
+  <div class="wrap">
+    <header class="sec-head"><p class="num">04</p><h2>Engineers</h2><p class="sub">レコーディング・ミックス・マスタリング</p></header>
+    <div class="grid grid-people" id="gridEngineers"></div>
+  </div>
+</section>
+
+<section class="sec" id="visual">
+  <div class="wrap">
+    <header class="sec-head"><p class="num">05</p><h2>Visual Creators</h2><p class="sub">写真・映像・イラスト・ヘアメイク</p></header>
+    <div class="grid grid-people" id="gridVisual"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="label">
+  <div class="wrap">
+    <header class="sec-head"><p class="num">06</p><h2>Core Music Label</h2><p class="sub">レーベルアーティスト</p></header>
+    <div class="grid grid-label" id="gridLabel"></div>
+    <p class="more"><a class="btn ghost" href="https://coremusic.jp/" target="_blank" rel="noopener">Core Music Label 公式サイト(外部サイトへ移動します)</a></p>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <header class="sec-head"><p class="num">07</p><h2>Services</h2><p class="sub">業務内容</p></header>
+    <ul class="svc" id="svc"></ul>
+  </div>
+</section>
+
+<section class="sec alt" id="company">
+  <div class="wrap narrow">
+    <header class="sec-head"><p class="num">08</p><h2>Company</h2><p class="sub">会社概要</p></header>
+    <dl class="company">
+      <div><dt>会社名</dt><dd>株式会社Core Creative(Core Creative Inc.)</dd></div>
+      <div><dt>所在地</dt><dd>〒220-0004 神奈川県横浜市西区北幸1丁目11番1号</dd></div>
+      <div><dt>事業内容</dt><dd>アーティスト・作家のマネージメントおよびプロデュース、音楽制作</dd></div>
+      <div><dt>SNS</dt><dd><a href="https://twitter.com/CoreCreativeJP" target="_blank" rel="noopener">Twitter @CoreCreativeJP</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec audition" id="audition">
+  <div class="wrap narrow">
+    <header class="sec-head"><p class="num">09</p><h2>Creators Audition</h2><p class="sub">作家オーディション・お問い合わせ</p></header>
+    <p class="lead">作詞家、作曲家、編曲家(トラックメイカー)、シンガー、エンジニアを募集しています。世界の音楽に興味のある方も歓迎です。</p>
+    <ul class="req">
+      <li>他のプロダクション、レコード会社、音楽出版社と専属契約をしていないこと</li>
+      <li>年齢、性別、国籍は問いません(未成年は保護者の同意が必要です)</li>
+      <li>作曲・編曲はDTMで制作できること。エンジニアはAvid Pro Toolsを使用できること</li>
+      <li>応募はMP3音源を最大5曲、ファイル転送サービスのリンクで提出。参加費は無料です</li>
+    </ul>
+    <div class="cta-box">
+      <p>応募・楽曲制作のご依頼・クリエイターへのお問い合わせは、現在のCore Creative公式サイトのフォームから受け付けています。<br><small>※この提案サイトのフォームは接続していません。ボタンを押すと既存サイトへ移動します。</small></p>
+      <a class="btn primary" href="https://corecreative.jp/contact" target="_blank" rel="noopener">オーディション・お問い合わせフォームへ</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-l">
+      <p class="foot-brand">CORE CREATIVE</p>
+      <p>© 2026 Core Creative Inc.</p>
+      <p class="proposal">これはリニューアルの提案用サイトです(検索エンジンには表示されません)。</p>
+    </div>
+    <p class="credit">Website designed by <a href="https://silverfoxpro.com/jap/" target="_blank" rel="noopener"><strong>Silver Fox Production ATL, Inc.</strong></a></p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="scrim" id="scrim"></div>
+  <button class="arrow prev" id="mPrev" aria-label="前へ">‹</button>
+  <button class="arrow next" id="mNext" aria-label="次へ">›</button>
+  <div class="sheet" id="sheet">
+    <div class="m-photo" id="mPhoto">
+      <div class="m-bg" id="mBg"></div>
+      <img id="mImg" alt="" draggable="false">
+      <button class="x" id="mClose" aria-label="閉じる">×</button>
+    </div>
+    <div class="m-body" id="mBody">
+      <p class="m-kicker" id="mKicker"></p>
+      <h3 id="mTitle"></h3>
+      <p class="m-head" id="mHead"></p>
+      <div class="m-text" id="mText"></div>
+      <div class="m-links" id="mLinks"></div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/data.js?v=1"></script>
+<script src="assets/js/app.js?v=1"></script>
+</body>
+</html>
